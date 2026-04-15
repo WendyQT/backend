@@ -1,0 +1,340 @@
+2026-04-01 13:40:31 - POST Data: {"nama":"acep","nip":"222","jabatan":"hji","unit_kerja":"resto","periode_tahun":2026,"tanggal_mulai":"2026-04-01","tanggal_selesai":"2026-04-04","keperluan":"nikah","alamat":"bdg","no_telp":"088","hak_cuti_tahunan":12,"hak_cuti_dipergunakan":0,"hak_cuti_sisa":12,"hak_cuti_diminta":4,"hak_cuti_sisa_akhir":8,"petugas_pengganti_nama":"-","petugas_pengganti_jabatan":"-","petugas_pengganti_alamat":"-","catatan_kordinator":"-","jumlah_hari":4,"user_id":3,"status":"pending","created_at":"2026-04-01T11:40:31.282Z"}
+SUKSES: ID = 11
+2026-04-01 13:46:37 - POST Data: {"nama":"acep","nip":"222","jabatan":"hji","unit_kerja":"resto","periode_tahun":2026,"tanggal_mulai":"2026-04-01","tanggal_selesai":"2026-04-01","keperluan":"linur","alamat":"kopo","no_telp":"0975","hak_cuti_tahunan":12,"hak_cuti_dipergunakan":0,"hak_cuti_sisa":12,"hak_cuti_diminta":1,"hak_cuti_sisa_akhir":11,"petugas_pengganti_nama":"","petugas_pengganti_jabatan":"","petugas_pengganti_alamat":"","catatan_kordinator":"","jumlah_hari":1,"user_id":3,"status":"pending","created_at":"2026-04-01T11:46:37.928Z"}
+SUKSES: ID = 12
+2026-04-01 14:07:11 - POST Data: {"karyawan_id":3,"nama":"acep","nip":"222","jabatan":"hji","unit_kerja":"resto","periode_tahun":2026,"jumlah_hari":1,"tanggal_mulai":"2026-04-01","tanggal_selesai":"2026-04-01","keperluan":"nikah","alamat":"bhk","no_telp":"0985","hak_cuti_tahunan":12,"hak_cuti_dipergunakan":0,"hak_cuti_sisa":12,"hak_cuti_diminta":1,"hak_cuti_sisa_akhir":11,"petugas_pengganti_nama":"","petugas_pengganti_jabatan":"","petugas_pengganti_alamat":"","catatan_kordinator":"","status":"pending","created_at":"2026-04-01 12:07:11"}
+SUKSES: ID = 13
+stdClass Object
+(
+    [tempat] => svf
+    [jenis_permohonan] => dvd
+    [jumlah] => 123
+    [keterangan] => 
+    [diajukanoleh] => d
+    [tanggal] => 2026-04-01
+)
+2026-04-02 06:37:40 - Request received
+Data received: 
+No data received
+2026-04-02 06:37:40 - Request received
+Data received: Array
+(
+    [karyawan_id] => 3
+    [nama] => acep
+    [nip] => 222
+    [jabatan] => hji
+    [unit_kerja] => resto
+    [periode_tahun] => 2026
+    [jumlah_hari] => 1
+    [tanggal_mulai] => 2026-04-02
+    [tanggal_selesai] => 2026-04-02
+    [keperluan] => ghj
+    [alamat] => jbj
+    [no_telp] => mm
+    [hak_cuti_tahunan] => 12
+    [hak_cuti_dipergunakan] => 0
+    [hak_cuti_sisa] => 12
+    [hak_cuti_diminta] => 1
+    [hak_cuti_sisa_akhir] => 11
+    [petugas_pengganti_nama] => 
+    [petugas_pengganti_jabatan] => 
+    [petugas_pengganti_alamat] => 
+    [catatan_kordinator] => 
+    [status] => pending
+    [created_at] => 2026-04-02 04:37:40
+)
+
+Database connected successfully
+stdClass Object
+(
+    [tempat] => resto
+    [jenis_permohonan] => hj
+    [jumlah] => 78
+    [keterangan] => hjk
+    [diajukanoleh] => acep
+    [tanggal] => 2026-04-02
+    [user_id] => 3
+    [user_nip] => 222
+)
+stdClass Object
+(
+    [tempat] => resto
+    [jenis_permohonan] => hj
+    [jumlah] => 78
+    [keterangan] => hjk
+    [diajukanoleh] => acep
+    [tanggal] => 2026-04-02
+    [user_id] => 3
+    [user_nip] => 222
+)
+stdClass Object
+(
+    [tempat] => resto
+    [jenis_permohonan] => j
+    [jumlah] => 2
+    [keterangan] => kk
+    [diajukanoleh] => acep
+    [tanggal] => 2026-04-02
+    [user_id] => 3
+    [user_nip] => 222
+)
+stdClass Object
+(
+    [tempat] => resto
+    [jenis_permohonan] => j
+    [jumlah] => 2
+    [keterangan] => kk
+    [diajukanoleh] => acep
+    [tanggal] => 2026-04-02
+    [user_id] => 3
+    [user_nip] => 222
+)
+stdClass Object
+(
+    [user_id] => 3
+    [jenis_permohonan] => j
+    [jumlah] => 2
+    [keterangan] => kk
+    [tanggal] => 2026-04-02
+)
+stdClass Object
+(
+    [user_id] => 3
+    [jenis_permohonan] => jk
+    [jumlah] => 3
+    [keterangan] => jk
+    [tanggal] => 2026-04-02
+)
+stdClass Object
+(
+    [user_id] => 3
+    [jenis_permohonan] => hjk
+    [jumlah] => 90
+    [keterangan] => jkk
+    [tanggal] => 2026-04-02
+)
+stdClass Object
+(
+    [user_id] => 3
+    [jenis_permohonan] => hjk
+    [jumlah] => 90
+    [keterangan] => jkk
+    [tanggal] => 2026-04-02
+)
+stdClass Object
+(
+    [user_id] => 3
+    [jenis_permohonan] => jkl
+    [jumlah] => 45
+    [keterangan] => mmm
+    [tanggal] => 2026-04-02
+)
+stdClass Object
+(
+    [user_id] => 3
+    [jenis_permohonan] => jkl
+    [jumlah] => 45
+    [keterangan] => mmm
+    [tanggal] => 2026-04-02
+)
+Array
+(
+    [time] => 2026-04-02 08:54:16
+    [raw_input] => {"user_id":3,"jenis_permohonan":"jhj","jumlah":23,"keterangan":"uio","tanggal":"2026-04-02"}
+    [post_data] => Array
+        (
+        )
+
+    [data_object] => stdClass Object
+        (
+            [user_id] => 3
+            [jenis_permohonan] => jhj
+            [jumlah] => 23
+            [keterangan] => uio
+            [tanggal] => 2026-04-02
+        )
+
+)
+Array
+(
+    [time] => 2026-04-02 08:54:45
+    [raw_input] => {"user_id":3,"jenis_permohonan":"jhj","jumlah":23,"keterangan":"uio","tanggal":"2026-04-02"}
+    [post_data] => Array
+        (
+        )
+
+    [data_object] => stdClass Object
+        (
+            [user_id] => 3
+            [jenis_permohonan] => jhj
+            [jumlah] => 23
+            [keterangan] => uio
+            [tanggal] => 2026-04-02
+        )
+
+)
+Array
+(
+    [time] => 2026-04-02 08:54:54
+    [raw_input] => {"user_id":3,"jenis_permohonan":"hjkl","jumlah":6,"keterangan":"jk","tanggal":"2026-04-02"}
+    [post_data] => Array
+        (
+        )
+
+    [data_object] => stdClass Object
+        (
+            [user_id] => 3
+            [jenis_permohonan] => hjkl
+            [jumlah] => 6
+            [keterangan] => jk
+            [tanggal] => 2026-04-02
+        )
+
+)
+Array
+(
+    [time] => 2026-04-02 08:55:47
+    [raw_input] => {"user_id":3,"jenis_permohonan":"ghj","jumlah":6,"keterangan":"bn","tanggal":"2026-04-02"}
+    [post_data] => Array
+        (
+        )
+
+    [data_object] => stdClass Object
+        (
+            [user_id] => 3
+            [jenis_permohonan] => ghj
+            [jumlah] => 6
+            [keterangan] => bn
+            [tanggal] => 2026-04-02
+        )
+
+)
+stdClass Object
+(
+    [user_id] => 3
+    [jenis_permohonan] => hjk
+    [jumlah] => 34
+    [keterangan] => kkk
+    [tanggal] => 2026-04-02
+)
+stdClass Object
+(
+    [user_id] => 3
+    [jenis_permohonan] => n,
+    [jumlah] => 8
+    [keterangan] => hjk
+    [tanggal] => 2026-04-02
+)
+stdClass Object
+(
+    [user_id] => 3
+    [jenis_permohonan] => n,
+    [jumlah] => 8
+    [keterangan] => hjk
+    [tanggal] => 2026-04-02
+)
+[2026-04-02 09:06:18] === New request received ===
+[2026-04-02 09:06:18] Request Method: POST
+[2026-04-02 09:06:18] Content-Type: application/json
+[2026-04-02 09:06:18] Database connected successfully
+[2026-04-02 09:06:18] Raw JSON input: {"user_id":3,"jenis_permohonan":"hjk","jumlah":23,"keterangan":"kk","tanggal":"2026-04-02"}
+[2026-04-02 09:06:18] Parsed input data: Array
+(
+    [user_id] => 3
+    [jenis_permohonan] => hjk
+    [jumlah] => 23
+    [keterangan] => kk
+    [tanggal] => 2026-04-02
+)
+
+[2026-04-02 09:06:18] Extracted data - user_id: 3, jenis: hjk, jumlah: 23, tanggal: 2026-04-02
+[2026-04-02 09:06:18] Error fetching user data: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'tempat' in 'field list'
+[2026-04-02 09:06:18] Using fallback data from input - tempat: , diajukanoleh: 
+[2026-04-02 09:06:18] Executing query with params: Array
+(
+    [:user_id] => 3
+    [:tempat] => 
+    [:diajukanoleh] => 
+    [:jenis_permohonan] => hjk
+    [:jumlah] => 23
+    [:keterangan] => kk
+    [:tanggal] => 2026-04-02
+)
+
+[2026-04-02 09:06:18] Insert error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'user_id' in 'field list'
+[2026-04-02 09:08:18] === New request received ===
+[2026-04-02 09:08:18] Request Method: POST
+[2026-04-02 09:08:18] Content-Type: application/json
+[2026-04-02 09:08:18] Database connected successfully
+[2026-04-02 09:08:18] Raw JSON input: {"user_id":3,"jenis_permohonan":"jb","jumlah":7,"keterangan":"hjkl","tanggal":"2026-04-02"}
+[2026-04-02 09:08:18] Parsed input data: Array
+(
+    [user_id] => 3
+    [jenis_permohonan] => jb
+    [jumlah] => 7
+    [keterangan] => hjkl
+    [tanggal] => 2026-04-02
+)
+
+[2026-04-02 09:08:18] Extracted data - user_id: 3, jenis: jb, jumlah: 7, tanggal: 2026-04-02
+[2026-04-02 09:08:18] Error fetching karyawan data: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'tempat' in 'field list'
+[2026-04-02 09:08:18] Using fallback data from input - tempat: , diajukanoleh: 
+[2026-04-02 09:08:18] Executing query with params: Array
+(
+    [:user_id] => 3
+    [:tempat] => 
+    [:diajukanoleh] => 
+    [:jenis_permohonan] => jb
+    [:jumlah] => 7
+    [:keterangan] => hjkl
+    [:tanggal] => 2026-04-02
+)
+
+[2026-04-02 09:08:18] Insert error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'user_id' in 'field list'
+[2026-04-02 09:17:26] === New request received ===
+[2026-04-02 09:17:26] Request Method: POST
+[2026-04-02 09:17:26] Content-Type: application/json
+[2026-04-02 09:17:26] Database connected successfully
+[2026-04-02 09:17:26] Raw JSON input: {"tempat":"dfjjds","jenis_permohonan":"Konsumsi","jumlah":2,"keterangan":"","diajukanoleh":"acep","tanggal":"2026-04-02","user_id":3,"user_nip":"222"}
+[2026-04-02 09:17:26] Parsed input data: Array
+(
+    [tempat] => dfjjds
+    [jenis_permohonan] => Konsumsi
+    [jumlah] => 2
+    [keterangan] => 
+    [diajukanoleh] => acep
+    [tanggal] => 2026-04-02
+    [user_id] => 3
+    [user_nip] => 222
+)
+
+[2026-04-02 09:17:26] Extracted data - user_id: 3, jenis: Konsumsi, jumlah: 2, tanggal: 2026-04-02
+[2026-04-02 09:17:26] Error fetching karyawan data: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'tempat' in 'field list'
+[2026-04-02 09:17:26] Using fallback data from input - tempat: dfjjds, diajukanoleh: acep
+[2026-04-02 09:17:26] Executing query with params: Array
+(
+    [:user_id] => 3
+    [:tempat] => dfjjds
+    [:diajukanoleh] => acep
+    [:jenis_permohonan] => Konsumsi
+    [:jumlah] => 2
+    [:keterangan] => 
+    [:tanggal] => 2026-04-02
+)
+
+[2026-04-02 09:17:26] Insert error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'user_id' in 'field list'
+2026-04-04 18:56:02 - {"nama":"as","nip":"11","jabatan":"as","unit_kerja":"KCP BRI","periode_tahun":2026,"jumlah_hari":"2","tanggal_mulai":"2026-04-04","tanggal_selesai":"2026-04-05","keperluan":"sacsac","alamat":"asc","no_telp":"32","hak_cuti_tahunan":"12","hak_cuti_dipergunakan":"12","hak_cuti_sisa":"12","hak_cuti_diminta":"12","hak_cuti_sisa_akhir":"12","petugas_pengganti_nama":"asc","petugas_pengganti_jabatan":"ascasc","petugas_pengganti_alamat":"scasc","catatan_kordinator":"asc","status":"pending","created_at":"2026-04-04T16:56:02.299Z"}
+2026-04-04 20:20:31 - {"nama":"xc ","nip":"c w","jabatan":"c ","unit_kerja":"Kanca BRI","periode_tahun":2026,"jumlah_hari":"2","tanggal_mulai":"2026-04-24","tanggal_selesai":"2026-05-06","keperluan":"c","alamat":"sd","no_telp":"2","hak_cuti_tahunan":"","hak_cuti_dipergunakan":"","hak_cuti_sisa":"","hak_cuti_diminta":"","hak_cuti_sisa_akhir":"","petugas_pengganti_nama":"","petugas_pengganti_jabatan":"","petugas_pengganti_alamat":"","catatan_kordinator":"","status":"pending","created_at":"2026-04-04T18:20:31.500Z"}
+2026-04-04 20:52:57 - {"nama":"acep","nip":"222","jabatan":"hji","unit_kerja":"resto","periode_tahun":2026,"jumlah_hari":"2","tanggal_mulai":"2026-04-05","tanggal_selesai":"2026-04-13","keperluan":"sdcsd","alamat":"dcds","no_telp":"32","hak_cuti_tahunan":"","hak_cuti_dipergunakan":"","hak_cuti_sisa":"","hak_cuti_diminta":"","hak_cuti_sisa_akhir":"","petugas_pengganti_nama":"","petugas_pengganti_jabatan":"","petugas_pengganti_alamat":"","catatan_kordinator":"","user_id":3,"status":"pending","created_at":"2026-04-04T18:52:57.774Z"}
+2026-04-04 21:02:00 - {"nama":"acep","nip":"222","jabatan":"hji","unit_kerja":"resto","periode_tahun":2026,"jumlah_hari":"3","tanggal_mulai":"2026-04-05","tanggal_selesai":"2026-04-06","keperluan":"sds","alamat":"sdcs","no_telp":"22","hak_cuti_tahunan":"","hak_cuti_dipergunakan":"","hak_cuti_sisa":"","hak_cuti_diminta":"","hak_cuti_sisa_akhir":"","petugas_pengganti_nama":"","petugas_pengganti_jabatan":"","petugas_pengganti_alamat":"","catatan_kordinator":"","user_id":3,"status":"pending","created_at":"2026-04-04T19:02:00.740Z"}
+2026-04-05 06:18:18 - {"nama":"acep","nip":"222","jabatan":"hji","unit_kerja":"resto","periode_tahun":2026,"jumlah_hari":"32","tanggal_mulai":"2026-04-05","tanggal_selesai":"2026-04-05","keperluan":"fdv","alamat":"fdv","no_telp":"3","hak_cuti_tahunan":"","hak_cuti_dipergunakan":"","hak_cuti_sisa":"","hak_cuti_diminta":"","hak_cuti_sisa_akhir":"","petugas_pengganti_nama":"","petugas_pengganti_jabatan":"","petugas_pengganti_alamat":"","catatan_kordinator":"","user_id":3,"status":"pending","created_at":"2026-04-05T04:18:18.364Z"}
+2026-04-05 07:03:56 - {"nama":"acep","nip":"222","jabatan":"hji","unit_kerja":"resto","periode_tahun":2026,"jumlah_hari":"2","tanggal_mulai":"2026-04-05","tanggal_selesai":"2026-04-06","keperluan":"dsc","alamat":"ec","no_telp":"32","hak_cuti_tahunan":"","hak_cuti_dipergunakan":"","hak_cuti_sisa":"","hak_cuti_diminta":"","hak_cuti_sisa_akhir":"","petugas_pengganti_nama":"","petugas_pengganti_jabatan":"","petugas_pengganti_alamat":"","catatan_kordinator":"","user_id":3,"status":"pending","created_at":"2026-04-05T05:03:56.067Z"}
+2026-04-05 07:04:10 - {"nama":"acep","nip":"222","jabatan":"hji","unit_kerja":"resto","periode_tahun":2026,"jumlah_hari":"2","tanggal_mulai":"2026-04-05","tanggal_selesai":"2026-04-06","keperluan":"dsc","alamat":"ec","no_telp":"32","hak_cuti_tahunan":"","hak_cuti_dipergunakan":"","hak_cuti_sisa":"","hak_cuti_diminta":"","hak_cuti_sisa_akhir":"","petugas_pengganti_nama":"","petugas_pengganti_jabatan":"","petugas_pengganti_alamat":"","catatan_kordinator":"","user_id":3,"status":"pending","created_at":"2026-04-05T05:04:10.333Z"}
+2026-04-05 09:36:39 - Input: 
+2026-04-05 11:39:41 - Input: 
+2026-04-05 12:15:53 - {"nama":"wendy","nip":"111","jabatan":"ga","unit_kerja":"bhorm","periode_tahun":2026,"jumlah_hari":"3","tanggal_mulai":"2026-04-05","tanggal_selesai":"2026-04-06","keperluan":"vc c","alamat":"d ","no_telp":"2","hak_cuti_tahunan":"","hak_cuti_dipergunakan":"","hak_cuti_sisa":"","hak_cuti_diminta":"","hak_cuti_sisa_akhir":"","petugas_pengganti_nama":"","petugas_pengganti_jabatan":"","petugas_pengganti_alamat":"","catatan_kordinator":"","user_id":2,"status":"pending","created_at":"2026-04-05T10:15:53.689Z"}
+2026-04-05 12:29:08 - {"nama":"wendy","nip":"111","jabatan":"ga","unit_kerja":"bhorm","periode_tahun":2026,"jumlah_hari":"2","tanggal_mulai":"2026-04-05","tanggal_selesai":"2026-04-05","keperluan":"dss","alamat":"dsc","no_telp":"22","hak_cuti_tahunan":"","hak_cuti_dipergunakan":"","hak_cuti_sisa":"","hak_cuti_diminta":"","hak_cuti_sisa_akhir":"","petugas_pengganti_nama":"","petugas_pengganti_jabatan":"","petugas_pengganti_alamat":"","catatan_kordinator":"","user_id":2,"status":"pending","created_at":"2026-04-05T10:29:07.977Z"}
+2026-04-05 12:34:40 - {"nama":"wendy","nip":"111","jabatan":"ga","unit_kerja":"bhorm","periode_tahun":2026,"jumlah_hari":"6","tanggal_mulai":"2026-04-06","tanggal_selesai":"2026-04-06","keperluan":"jbkjb","alamat":"vvy","no_telp":"hvh","hak_cuti_tahunan":"","hak_cuti_dipergunakan":"","hak_cuti_sisa":"","hak_cuti_diminta":"","hak_cuti_sisa_akhir":"","petugas_pengganti_nama":"","petugas_pengganti_jabatan":"","petugas_pengganti_alamat":"","catatan_kordinator":"","user_id":2,"status":"pending","created_at":"2026-04-05T10:34:40.573Z"}
+2026-04-05 12:43:19 - {"nama":"acep","nip":"222","jabatan":"hji","unit_kerja":"resto","periode_tahun":2026,"jumlah_hari":"1","tanggal_mulai":"2026-04-05","tanggal_selesai":"2026-04-05","keperluan":"saxasx","alamat":"acac","no_telp":"1","hak_cuti_tahunan":"","hak_cuti_dipergunakan":"","hak_cuti_sisa":"","hak_cuti_diminta":"","hak_cuti_sisa_akhir":"","petugas_pengganti_nama":"","petugas_pengganti_jabatan":"","petugas_pengganti_alamat":"","catatan_kordinator":"","user_id":3,"status":"pending","created_at":"2026-04-05T10:43:19.533Z"}
+2026-04-05 12:51:09 - {"nama":"acep","nip":"222","jabatan":"hji","unit_kerja":"resto","periode_tahun":2026,"tanggal_mulai":"2026-04-05","tanggal_selesai":"2026-04-05","keperluan":"scsc","alamat":"sdcsd","no_telp":"sdds","hak_cuti_tahunan":"12","hak_cuti_dipergunakan":"0","hak_cuti_sisa":"12","hak_cuti_diminta":"1","hak_cuti_sisa_akhir":"11","petugas_pengganti_nama":"","petugas_pengganti_jabatan":"","petugas_pengganti_alamat":"","catatan_kordinator":"","jumlah_hari":"1","user_id":3,"status":"pending","created_at":"2026-04-05T10:51:09.036Z"}
+2026-04-09 12:20:08 - Input: 

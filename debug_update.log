@@ -1,0 +1,280 @@
+2026-04-02 07:43:35 - Request started
+OPTIONS request handled
+2026-04-02 07:43:35 - Request started
+Raw input: {"id":"13","admin_name":"Admin","status":"disetujui","keterangan_admin":"","disetujui_oleh":"","tanggal_setuju":"2026-04-02"}
+Decoded data: stdClass Object
+(
+    [id] => 13
+    [admin_name] => Admin
+    [status] => disetujui
+    [keterangan_admin] => 
+    [disetujui_oleh] => 
+    [tanggal_setuju] => 2026-04-02
+)
+
+Executing SQL: UPDATE permohonan SET 
+            status = ?, 
+            keterangan_admin = ?, 
+            disetujui_oleh = ?,
+            admin_name = ?,
+            disetujui_pada = NOW(),
+            updated_at = NOW()
+            WHERE id = ?
+Rows affected: 1
+2026-04-02 07:43:35 - Request ended
+
+2026-04-02 09:28:23 - Request started
+OPTIONS request handled
+2026-04-02 09:28:23 - Request started
+Raw input: {"id":"14","admin_name":"Admin","status":"disetujui","keterangan_admin":"","disetujui_oleh":"","tanggal_setuju":"2026-04-02"}
+Decoded data: stdClass Object
+(
+    [id] => 14
+    [admin_name] => Admin
+    [status] => disetujui
+    [keterangan_admin] => 
+    [disetujui_oleh] => 
+    [tanggal_setuju] => 2026-04-02
+)
+
+Executing SQL: UPDATE permohonan SET 
+            status = ?, 
+            keterangan_admin = ?, 
+            disetujui_oleh = ?,
+            admin_name = ?,
+            disetujui_pada = NOW(),
+            updated_at = NOW()
+            WHERE id = ?
+Rows affected: 1
+2026-04-02 09:28:23 - Request ended
+
+2026-04-02 09:48:26 - Request started
+OPTIONS request handled
+2026-04-02 09:48:26 - Request started
+Raw input: {"id":"13","admin_name":"Admin","status":"ditolak","keterangan_admin":""}
+Decoded data: stdClass Object
+(
+    [id] => 13
+    [admin_name] => Admin
+    [status] => ditolak
+    [keterangan_admin] => 
+)
+
+Executing SQL: UPDATE permohonan SET 
+            status = ?, 
+            keterangan_admin = ?, 
+            admin_name = ?,
+            updated_at = NOW()
+            WHERE id = ?
+Rows affected: 1
+2026-04-02 09:48:26 - Request ended
+
+2026-04-04 11:11:30 - Request started
+OPTIONS request handled
+2026-04-04 11:11:30 - Request started
+Raw input: {"id":"15","admin_name":"Admin","status":"ditolak","keterangan_admin":"gggg"}
+Decoded data: stdClass Object
+(
+    [id] => 15
+    [admin_name] => Admin
+    [status] => ditolak
+    [keterangan_admin] => gggg
+)
+
+Executing SQL: UPDATE permohonan SET 
+            status = ?, 
+            keterangan_admin = ?, 
+            admin_name = ?,
+            updated_at = NOW()
+            WHERE id = ?
+Rows affected: 1
+2026-04-04 11:11:30 - Request ended
+
+2026-04-05 06:22:50 - Request started
+OPTIONS request handled
+2026-04-05 06:22:50 - Request started
+Raw input: {"id":"16","admin_name":"Admin","status":"disetujui","keterangan_admin":"ok","disetujui_oleh":"wendi","tanggal_setuju":"2026-04-05"}
+Decoded data: stdClass Object
+(
+    [id] => 16
+    [admin_name] => Admin
+    [status] => disetujui
+    [keterangan_admin] => ok
+    [disetujui_oleh] => wendi
+    [tanggal_setuju] => 2026-04-05
+)
+
+Executing SQL: UPDATE permohonan SET 
+            status = ?, 
+            keterangan_admin = ?, 
+            disetujui_oleh = ?,
+            admin_name = ?,
+            disetujui_pada = NOW(),
+            updated_at = NOW()
+            WHERE id = ?
+Rows affected: 1
+2026-04-05 06:22:50 - Request ended
+
+2026-04-05 06:23:13 - Request started
+OPTIONS request handled
+2026-04-05 06:23:13 - Request started
+Raw input: {"id":"14","admin_name":"Admin","status":"diterima","diterima_oleh":"dadand","tanggal_terima":"2026-04-05"}
+Decoded data: stdClass Object
+(
+    [id] => 14
+    [admin_name] => Admin
+    [status] => diterima
+    [diterima_oleh] => dadand
+    [tanggal_terima] => 2026-04-05
+)
+
+Executing SQL: UPDATE permohonan SET 
+            status = ?, 
+            diterima_oleh = ?,
+            admin_name = ?,
+            diterima_pada = NOW(),
+            updated_at = NOW()
+            WHERE id = ?
+Rows affected: 1
+2026-04-05 06:23:13 - Request ended
+
+2026-04-06 04:47:55 - Request started
+OPTIONS request handled
+2026-04-06 04:47:55 - Request started
+Raw input: {"id":"17","admin_name":"Admin","status":"disetujui","keterangan_admin":"","disetujui_oleh":"","tanggal_setuju":"2026-04-06"}
+Decoded data: stdClass Object
+(
+    [id] => 17
+    [admin_name] => Admin
+    [status] => disetujui
+    [keterangan_admin] => 
+    [disetujui_oleh] => 
+    [tanggal_setuju] => 2026-04-06
+)
+
+Executing SQL: UPDATE permohonan SET 
+            status = ?, 
+            keterangan_admin = ?, 
+            disetujui_oleh = ?,
+            admin_name = ?,
+            disetujui_pada = NOW(),
+            updated_at = NOW()
+            WHERE id = ?
+Rows affected: 1
+2026-04-06 04:47:55 - Request ended
+
+2026-04-12 17:38:58 - Request started
+OPTIONS request handled
+2026-04-12 17:38:58 - Request started
+Raw input: {"id":"20","admin_name":"Admin","status":"diproses","keterangan_admin":"ok"}
+Decoded data: stdClass Object
+(
+    [id] => 20
+    [admin_name] => Admin
+    [status] => diproses
+    [keterangan_admin] => ok
+)
+
+Executing SQL: UPDATE permohonan SET 
+            status = ?, 
+            keterangan_admin = ?, 
+            admin_name = ?,
+            updated_at = NOW()
+            WHERE id = ?
+Rows affected: 1
+2026-04-12 17:38:58 - Request ended
+
+2026-04-12 17:40:09 - Request started
+OPTIONS request handled
+2026-04-12 17:40:09 - Request started
+Raw input: {"id":"21","admin_name":"Admin","status":"ditolak","keterangan_admin":"nanti yaaa"}
+Decoded data: stdClass Object
+(
+    [id] => 21
+    [admin_name] => Admin
+    [status] => ditolak
+    [keterangan_admin] => nanti yaaa
+)
+
+Executing SQL: UPDATE permohonan SET 
+            status = ?, 
+            keterangan_admin = ?, 
+            admin_name = ?,
+            updated_at = NOW()
+            WHERE id = ?
+Rows affected: 1
+2026-04-12 17:40:09 - Request ended
+
+2026-04-12 17:41:42 - Request started
+OPTIONS request handled
+2026-04-12 17:41:42 - Request started
+Raw input: {"id":"22","admin_name":"Admin","status":"disetujui","keterangan_admin":"siap","disetujui_oleh":"wen","tanggal_setuju":"2026-04-12"}
+Decoded data: stdClass Object
+(
+    [id] => 22
+    [admin_name] => Admin
+    [status] => disetujui
+    [keterangan_admin] => siap
+    [disetujui_oleh] => wen
+    [tanggal_setuju] => 2026-04-12
+)
+
+Executing SQL: UPDATE permohonan SET 
+            status = ?, 
+            keterangan_admin = ?, 
+            disetujui_oleh = ?,
+            admin_name = ?,
+            disetujui_pada = NOW(),
+            updated_at = NOW()
+            WHERE id = ?
+Rows affected: 1
+2026-04-12 17:41:43 - Request ended
+
+2026-04-12 17:42:57 - Request started
+OPTIONS request handled
+2026-04-12 17:42:57 - Request started
+Raw input: {"id":"23","admin_name":"Admin","status":"disetujui","keterangan_admin":"sip","disetujui_oleh":"ween","tanggal_setuju":"2026-04-12"}
+Decoded data: stdClass Object
+(
+    [id] => 23
+    [admin_name] => Admin
+    [status] => disetujui
+    [keterangan_admin] => sip
+    [disetujui_oleh] => ween
+    [tanggal_setuju] => 2026-04-12
+)
+
+Executing SQL: UPDATE permohonan SET 
+            status = ?, 
+            keterangan_admin = ?, 
+            disetujui_oleh = ?,
+            admin_name = ?,
+            disetujui_pada = NOW(),
+            updated_at = NOW()
+            WHERE id = ?
+Rows affected: 1
+2026-04-12 17:42:57 - Request ended
+
+2026-04-12 17:43:19 - Request started
+OPTIONS request handled
+2026-04-12 17:43:19 - Request started
+Raw input: {"id":"23","admin_name":"Admin","status":"diterima","diterima_oleh":"saprol","tanggal_terima":"2026-04-12"}
+Decoded data: stdClass Object
+(
+    [id] => 23
+    [admin_name] => Admin
+    [status] => diterima
+    [diterima_oleh] => saprol
+    [tanggal_terima] => 2026-04-12
+)
+
+Executing SQL: UPDATE permohonan SET 
+            status = ?, 
+            diterima_oleh = ?,
+            admin_name = ?,
+            diterima_pada = NOW(),
+            updated_at = NOW()
+            WHERE id = ?
+Rows affected: 1
+2026-04-12 17:43:19 - Request ended
+
